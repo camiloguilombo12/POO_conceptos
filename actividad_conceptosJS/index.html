@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Deportes JS</title>
+</head>
+<body>
+  <h2>Resultados de los deportes</h2>
+  <div id="output"></div>
+
+  <script src="./JS/Deporte.js"></script>
+  <script src="./JS/Atletismo.js"></script>
+  <script src="./JS/Baloncesto.js"></script>
+  <script src="./JS/Futbol.js"></script>
+  <script src="./JS/Natacion.js"></script>
+  <script src="./JS/Voleibol.js"></script>
+
+<script>
+    const out = document.getElementById('output');
+
+    const originalLog = console.log;
+    console.log = (...args) => {
+        const p = document.createElement('p');
+        p.textContent = args.join(' ');
+        out.appendChild(p);
+        originalLog(...args);
+    };
+
+    const futbol = new Futbol('Futbol', 11, 90, 'Cesped');
+    const basket = new Baloncesto('Baloncesto', 5, 'Madera', 40);
+    const atletismo = new Atletismo('Atletismo', 10, 'Pista sintetica');
+    const natacion = new Natacion('Natacion', 15, 'Piscina olimpica');
+    const voley = new Voleibol('Voleibol', 6, 60, 'Cancha de madera');
+
+
+    futbol.MostrarReglas();
+    futbol.AnotarGol();
+    console.log(futbol.InfoLiga());
+    console.log('----------------------');
+
+    basket.MostrarReglas();
+    basket.Anotar(2);
+    console.log(basket.EstadoTemporada());
+    console.log('----------------------');
+
+    atletismo.MostrarReglas();
+    atletismo.GanarMedalla();
+    console.log(atletismo.MostrarRecord());
+    console.log('----------------------');
+
+    natacion.MostrarReglas();
+    natacion.CambiarEstilo('mariposa');
+    console.log(natacion.MostrarPiscina());
+    console.log('----------------------');
+
+    voley.MostrarReglas();
+    voley.CambiarTipo('Playa');
+    console.log(voley.MostrarEntrenador());
+    console.log(voley.Resumen());
+</script>
+</body>
+</html>

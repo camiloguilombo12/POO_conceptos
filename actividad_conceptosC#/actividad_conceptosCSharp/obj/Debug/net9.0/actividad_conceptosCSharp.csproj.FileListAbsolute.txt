@@ -1,0 +1,14 @@
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\obj\Debug\net9.0\actividad_conceptosCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\obj\Debug\net9.0\actividad_conceptosCSharp.AssemblyInfoInputs.cache
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\obj\Debug\net9.0\actividad_conceptosCSharp.AssemblyInfo.cs
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\obj\Debug\net9.0\actividad_conceptosCSharp.csproj.CoreCompileInputs.cache
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\bin\Debug\net9.0\actividad_conceptosCSharp.exe
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\bin\Debug\net9.0\actividad_conceptosCSharp.deps.json
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\bin\Debug\net9.0\actividad_conceptosCSharp.runtimeconfig.json
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\bin\Debug\net9.0\actividad_conceptosCSharp.dll
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\bin\Debug\net9.0\actividad_conceptosCSharp.pdb
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\obj\Debug\net9.0\actividad_conceptosCSharp.dll
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\obj\Debug\net9.0\refint\actividad_conceptosCSharp.dll
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\obj\Debug\net9.0\actividad_conceptosCSharp.pdb
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\obj\Debug\net9.0\actividad_conceptosCSharp.genruntimeconfig.cache
+C:\Users\JUAN CAMILO\OneDrive\Documentos\POO_conceptos_corredor\actividad_conceptosC#\actividad_conceptosCSharp\obj\Debug\net9.0\ref\actividad_conceptosCSharp.dll

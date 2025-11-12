@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "actividad_conceptosC#", "actividad_conceptosC#", "{A97282AE-735B-B9F1-43AD-5E12A1E15DE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "actividad_conceptosCSharp", "actividad_conceptosC#\actividad_conceptosCSharp\actividad_conceptosCSharp.csproj", "{92FED1AD-67B4-44B1-FF79-4DC940EC1B7D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{92FED1AD-67B4-44B1-FF79-4DC940EC1B7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92FED1AD-67B4-44B1-FF79-4DC940EC1B7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92FED1AD-67B4-44B1-FF79-4DC940EC1B7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92FED1AD-67B4-44B1-FF79-4DC940EC1B7D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{92FED1AD-67B4-44B1-FF79-4DC940EC1B7D} = {A97282AE-735B-B9F1-43AD-5E12A1E15DE5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BFCB0347-4951-482E-A521-89C5340EC260}
+	EndGlobalSection
+EndGlobal
